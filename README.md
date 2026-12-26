@@ -1,0 +1,7 @@
+# Kitchen Perfumery — make.fun bounty entry
+
+[![make.fun · u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/acakacak099-creator/kitchenperf26-20261226-repo/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4/acakacak099-creator/kitchenperf26-20261226-repo/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4)
+
+Original DIY perfume recipe "Midnight Roast" (968 chars) inspired by Black Opium notes: bitter coffee (2.40 g) outweighing vanilla (1.80 g) so it reads deep gourmand, not cafe; grams per ingredient, mixing order, 14-day maceration + 7-day cure, patch test. `main.py` writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR`), chmod 0644.
